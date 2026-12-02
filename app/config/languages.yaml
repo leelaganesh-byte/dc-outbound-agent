@@ -1,0 +1,46 @@
+# Supported languages — configurable per client
+# sarvam_code: the language code for Sarvam STT/TTS
+# greeting: opening phrase for AI disclosure
+
+languages:
+  hi-IN:
+    name: Hindi
+    sarvam_code: hi-IN
+    tts_voice: bulbul:v2
+    greeting: "नमस्ते"
+    disclosure: >
+      मैं Digital Catalyst का एक AI असिस्टेंट हूं। यह कॉल रिकॉर्ड की जाएगी।
+      क्या आप अभी दो मिनट बात कर सकते हैं?
+
+  te-IN:
+    name: Telugu
+    sarvam_code: te-IN
+    tts_voice: bulbul:v2
+    greeting: "నమస్కారం"
+    disclosure: >
+      నేను Digital Catalyst నుండి AI అసిస్టెంట్‌ని. ఈ కాల్ రికార్డ్ చేయబడుతుంది।
+      మీకు ఇప్పుడు రెండు నిమిషాలు మాట్లాడగలరా?
+
+  en-IN:
+    name: English
+    sarvam_code: en-IN
+    tts_voice: bulbul:v2
+    greeting: "Hello"
+    disclosure: >
+      I'm an AI assistant from Digital Catalyst. This call is recorded.
+      Is this a good time to talk for two minutes?
+
+  ta-IN:
+    name: Tamil
+    sarvam_code: ta-IN
+    tts_voice: bulbul:v2
+    greeting: "வணக்கம்"
+    disclosure: >
+      நான் Digital Catalyst-இன் AI உதவியாளர். இந்த அழைப்பு பதிவு செய்யப்படுகிறது.
+      இப்போது இரண்டு நிமிடம் பேசலாமா?
+
+# Default language if lead's language is unknown
+default_language: hi-IN
+
+# Language detection: first N words of lead's response are sent to Gemini for detection
+language_detection_words: 10

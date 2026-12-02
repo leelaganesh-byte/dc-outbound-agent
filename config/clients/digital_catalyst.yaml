@@ -1,0 +1,45 @@
+# Client configuration for Digital Catalyst
+# Copy this file for each new client. No code changes needed.
+
+client:
+  id: digital_catalyst
+  name: "Digital Catalyst"
+  ghl_location_id: "YOUR_GHL_LOCATION_ID"      # from GHL Settings → Location ID
+
+  # Language preference (hi-IN | te-IN | en-IN | ta-IN)
+  default_language: hi-IN
+
+  # Calling config
+  calling_hours_start: "09:00"
+  calling_hours_end:   "21:00"
+  calling_timezone:    "Asia/Kolkata"
+  max_attempts_per_lead: 3
+  retry_delays_minutes: "15,240,1440"
+
+  # Plivo caller ID override (uses global if not set)
+  # caller_id: "+911XXXXXXXXXX"
+
+  # GHL calendar ID for appointment booking
+  calendar_id: "YOUR_CALENDAR_ID"
+
+  # Campaign config
+  campaign:
+    goal: >
+      Qualify leads interested in digital marketing services
+      and book a free strategy call.
+    services_offered: >
+      SEO, Google Ads, Social Media Marketing, Website Design,
+      Lead Generation, CRM Automation (GoHighLevel).
+    qual_questions:
+      - "क्या आपका कोई business है जिसके लिए online marketing चाहिए?"
+      - "अभी आपका monthly marketing budget क्या है?"
+      - "क्या आप अपने business के लिए more leads generate करना चाहते हैं?"
+      - "क्या आपने पहले कभी digital agency के साथ काम किया है?"
+
+  # GHL pipeline stage IDs (from GHL → Pipelines)
+  pipeline:
+    interested:          "stage_interested_id"
+    appointment_booked:  "stage_booked_id"
+    not_interested:      "stage_cold_id"
+    callback_requested:  "stage_followup_id"
+    dnc:                 "stage_dnc_id"
